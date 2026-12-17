@@ -1,11 +1,11 @@
 {
-  "name": "Cricket Auction Game",
-  "short_name": "Auction",
+  "name": "IPL Cricket Auction Game",
+  "short_name": "IPL Auction",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#0b1020",
   "theme_color": "#101326",
-  "description": "Offline cricket player auction game",
+  "description": "Offline IPL cricket auction game",
   "icons": [
     {
       "src": "icon.svg",
