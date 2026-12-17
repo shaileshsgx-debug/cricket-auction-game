@@ -1,0 +1,17 @@
+{
+  "name": "Cricket Auction Game",
+  "short_name": "Auction",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#101326",
+  "description": "Offline cricket player auction game",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
