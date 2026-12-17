@@ -1,17 +1,9 @@
 {
-  "name": "IPL Cricket Auction Game",
+  "name": "IPL Auction Arena 2025",
   "short_name": "IPL Auction",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#0b1020",
-  "theme_color": "#101326",
-  "description": "Offline IPL cricket auction game",
-  "icons": [
-    {
-      "src": "icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    }
-  ]
+  "background_color": "#080d1b",
+  "theme_color": "#080d1b",
+  "orientation": "portrait"
 }

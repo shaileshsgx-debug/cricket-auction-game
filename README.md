@@ -1,19 +1,23 @@
-# IPL Cricket Auction Game — All-in-one update
+# IPL Auction Arena 2025
+
+Mobile-first offline PWA auction simulator.
+
+## Files
+- `index.html` app
+- `players-2025.json` uploaded 574-player auction registration list
+- `manifest.json`, `sw.js`, `icon.svg` PWA files
 
 ## Included
-- Android mobile-first PWA and offline cache
-- IPL 2025 auction-list JSON (574 players)
-- 10 IPL teams; choose one human team and 9 computer teams
-- Easy / Medium / Hard AI bidding with purse, squad-size and overseas-player checks
-- IPL 2025-style purse (₹120 crore), 25-player squad cap, 8 overseas cap
-- Auctioneer speech announcements in English, Hindi or mixed mode using the device speech engine
-- Manual human bids, AI bidding rounds, sold/unsold, purse dashboard, results and backup export
+- 10 IPL franchises
+- 2025 pre-auction retention squads and remaining purse
+- 1 human team + 9 AI teams
+- pre-auction role priorities, max bid, shortlist and avoid list
+- automatic AI bid rounds, human bid/pass, countdown and automatic SOLD/UNSOLD
+- live purse dashboard, team squads, results and localStorage
+- English/Hindi device speech synthesis
 
-## Publish on GitHub Pages
-Upload/replace `index.html`, `sw.js`, `manifest.json`, `icon.svg`, and `players-2025.json` in the repository root. Enable GitHub Pages from Settings → Pages → Deploy from a branch → main → /(root).
-
-## Important limitations
-- The uploaded player JSON has `photo: null` for players. This build shows role placeholders until real licensed player photos are supplied.
-- The supplied files did not include official IPL team logo image files, so team initials/emoji are used.
-- Speech uses Android/browser speech synthesis. Hindi/English voice availability offline depends on installed device voice packs; it is not a bundled guaranteed offline voice.
-- AI bidding is game logic for entertainment, not an official IPL auction engine.
+## Notes
+- Official team logo artwork and player portraits were not included in the supplied files. Team monogram badges and player placeholders are used.
+- Voice uses Android/browser speech synthesis; voice availability and offline operation depend on installed device voices.
+- This is a simulation, not an official IPL auction system. RTM rights are shown as retained-squad metadata but full RTM auction mechanics are not implemented.
+- Deploy all files in the repository root (GitHub Pages).
